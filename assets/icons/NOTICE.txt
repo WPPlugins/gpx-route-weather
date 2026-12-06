@@ -1,0 +1,9 @@
+Icônes météo
+============
+
+Les 29 SVG numérotés ont été créés pour STAVELYS pour le projet Fadas du Tanneron (25 novembre 2026). Les cinq autres SVG (trois variantes nocturnes, lever et coucher du soleil)
+ont été créés pour GPX Route Weather.
+
+Il ne s'agit pas d'un pack Meteocons intégré ni d'une ressource graphique
+tierce sous licence séparée. Ces 34 fichiers originaux sont distribués avec
+GPX Route Weather sous la licence GPL-2.0-or-later du plugin.

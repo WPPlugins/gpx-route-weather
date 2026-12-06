@@ -1,0 +1,30 @@
+.gpxrw-admin-page { max-width: 1440px; }
+.gpxrw-banner { display: flex; align-items: center; gap: 1.4rem; padding: 1.5rem; margin: 1.2rem 0 0; background: linear-gradient(110deg,#102940,#126a67 66%,#158c82); color: #fff; box-shadow: 0 12px 30px #10294022; }
+.gpxrw-banner img { flex: none; }
+.gpxrw-banner strong { font-size: 1.5rem; line-height: 1.2; }
+.gpxrw-banner p { margin: .45rem 0 0; font-size: .95rem; max-width: 56rem; }
+.gpxrw-banner a { margin-left: auto; white-space: nowrap; color: #102940; background: #fff; text-decoration: none; padding: .7rem 1rem; font-weight: 700; }
+.gpxrw-support-notice { margin: 0 0 1.5rem; padding: .8rem 1rem; border: 1px solid #c3c4c7; border-left: 4px solid #158c82; background: #fff; color: #1d2327; }
+.gpxrw-admin-page .nav-tab-wrapper { margin-bottom: 1.5rem; }
+.gpxrw-admin-page .gpxrw-admin-group { background: #fff; border: 1px solid #c3c4c7; padding: 1rem; margin-bottom: 1.4rem; }
+.gpxrw-admin-page .gpxrw-admin-group legend { padding: .2rem .6rem; font-size: 1rem; }
+.gpxrw-admin-page .gpxrw-fields { grid-template-columns: repeat(auto-fit,minmax(12rem,1fr)); }
+.gpxrw-admin-page .gpxrw-field { font-size: .85rem; }
+.gpxrw-admin-page .gpxrw-field input,.gpxrw-admin-page .gpxrw-field select { width: 100%; max-width: none; }
+.gpxrw-admin-page .gpxrw-preview-column { align-self: start; position: sticky; top: 3rem; }
+.gpxrw-admin-page [data-gpxrw-preview] { min-height: 13rem; }
+.gpxrw-admin-page [data-gpxrw-code] { width: 100%; }
+.gpxrw-help-table { overflow: auto; }
+@media (max-width: 782px) { .gpxrw-banner { flex-wrap: wrap; } .gpxrw-banner a { margin-left: 0; } .gpxrw-admin-page .gpxrw-preview-column { position: static; } }
+.gpxrw-admin-page .gpxrw-color-row { display: flex; align-items: center; gap: .45rem; }
+.gpxrw-admin-page .gpxrw-color-row input[type=color] { flex: 0 0 3.2rem; width: 3.2rem; height: 2.4rem; padding: .15rem; cursor: pointer; }
+.gpxrw-admin-page .gpxrw-color-row input[type=text] { min-width: 0; font-family: ui-monospace,monospace; text-transform: uppercase; }
+.gpxrw-admin-page :is(input,select,textarea,button) { border-radius: 0; }
+.gpxrw-admin-page .gpxrw-error-fields { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,22rem),1fr)); gap: 1rem; }
+.gpxrw-admin-page .gpxrw-error-fields textarea { width: 100%; max-width: 100%; box-sizing: border-box; resize: vertical; }
+.gpxrw-admin-page .gpxrw-field textarea { width: 100%; max-width: 100%; box-sizing: border-box; resize: vertical; }
+.gpxrw-admin-page .gpxrw-cache-list { max-width: 100%; padding-left: 1.5rem; overflow-wrap: anywhere; word-break: break-word; }
+.gpxrw-admin-page .gpxrw-settings-transfer { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem 1rem; margin: 1rem 0 1.5rem; }
+.gpxrw-admin-page .gpxrw-settings-transfer form { margin: 0; }
+.gpxrw-admin-page .gpxrw-settings-transfer .button { margin: 0; }
+.gpxrw-admin-page .gpxrw-settings-transfer input[type=file] { max-width: min(100%, 22rem); }
